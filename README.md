@@ -1,5 +1,3 @@
--- Script colocado em um LocalScript dentro de StarterGui
-
 local player = game.Players.LocalPlayer
 local gui = Instance.new("ScreenGui", player:WaitForChild("PlayerGui"))
 
